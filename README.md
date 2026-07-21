@@ -10,18 +10,6 @@ Previously completed my **B.Tech in Computer Engineering** (Major in Data Scienc
  
  **Graduating Dec 2026 · Open to Summer 2027 FTE roles in Data Engineering, Analytics & Applied AI**
 
-<p align="left"> 
-  <a href="https://yashdoshi.vercel.app/"> 
-    <img src="https://img.shields.io/badge/🌐_Portfolio-Visit-111827?style=for-the-badge&logoColor=white" alt="Portfolio" /> 
-  </a> 
-  <a href="https://yashdoshi.vercel.app/assets/Yash_Doshi_Resume.pdf"> 
-    <img src="https://img.shields.io/badge/📄_Resume-View-blue?style=for-the-badge&logo=adobe-acrobat-reader&logoColor=white" alt="Resume" /> 
-  </a>
-  <a href="https://www.linkedin.com/in/vineesha-avasarala/"> 
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /> 
-  </a> 
-</p>
-
 ---
 
 ### 🔭 Currently working as...
