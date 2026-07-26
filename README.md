@@ -1,5 +1,5 @@
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,100:2575fc&height=150&width=1000&section=header&text=Avasarala%20Lakshmi%20Vineesha&fontSize=44&fontAlignY=38&animation=twinkling&fontColor=ffffff)
-
+![Profile Views](https://komarev.com/ghpvc/?username=vineesha035&label=Profile%20Views&color=A960FF&style=for-the-badge)
 # Hi, I'm Vineesha! 👋
 
 I'm a Master's student in **Computational Data Science** at **University of California, Riverside** (Borns College of Engineering), focused on AI systems, data engineering, and full-stack software.
