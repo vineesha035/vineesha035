@@ -84,15 +84,8 @@ Developed Python and Selenium automation to synchronize high-net-worth client po
 * ![AZ - 204](https://drive.google.com/drive/u/1/folders/1tN4agpUPyHKvMizMF3jH3KR7x0GKR49N) **Microsoft Certified: Azure Developer Associate**
 * ![AZ - 900](https://drive.google.com/drive/u/1/folders/1tN4agpUPyHKvMizMF3jH3KR7x0GKR49N) **Microsoft Certified: Azure Fundamentals**
 * ![Databricks](https://credentials.databricks.com/40d28b62-057b-47eb-b5a8-87a7e63f7281#acc.kbC41Zsh) **Academy Accreditation - Generative AI Fundamentals**
-* ![LinkedIn](https://drive.google.com/drive/u/1/folders/1tN4agpUPyHKvMizMF3jH3KR7x0GKR49N) **AI for Project Management**
+* ![LinkedIn](https://drive.google.com/drive/u/1/folders/1tN4agpUPyHKvMizMF3jH3KR7x0GKR49N) **Learning Excel: Data Analysis**
 
----
-
-### 📊 GitHub Stats
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=vineesha035&show_icons=true&theme=radical" height="180" alt="Vineesha's GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vineesha035&layout=compact&theme=radical" height="180" alt="Vineesha's Top Languages" />
-</div>
 ---
 
 ### 🤝 Connect with me
