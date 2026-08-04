@@ -32,20 +32,6 @@ Developed Python and Selenium automation to synchronize high-net-worth client po
 
 ---
 
-
-### 📜 Publications & Research
-
-* **[Interpretable Machine Learning in Healthcare – An XAI Approach for Diabetes Prediction](https://www.ijteonline.in/assets/uploads/issue_pdf/1772469849.pdf)**
-  *2nd International Conference on Multimodal Agentic AI (ICMAAI-25) · June 2025*
-
-* **[Revolutionizing Anxiety Treatment: The Role of Augmented Reality in Exposure Therapy](https://ieeexplore.ieee.org/document/10960229)**
-  *IEEE International Conference on AI Trends · IEEE Xplore · April 2025*
-
-* **[Comparison of YOLO Models Object Detection from Parking Spot Images](https://kuey.net/index.php/kuey/article/view/7025)**
-  *Educational Administration: Theory and Practice · Scopus-Indexed · April 2024*
-
----
-
 ### 🛠️ Technical Arsenal
 
 **Languages & Scripting:**
@@ -95,10 +81,11 @@ Developed Python and Selenium automation to synchronize high-net-worth client po
 
 ### 📜 Licenses & Certifications
 
-* ![AWS](https://img.shields.io/badge/AWS-Certified_AI_Practitioner-232F3E?style=flat-square&logo=amazon-aws&logoColor=white) **AWS Certified AI Practitioner**
-* ![Google Cloud](https://img.shields.io/badge/Google_Cloud-Career_Practitioner-4285F4?style=flat-square&logo=google-cloud&logoColor=white) **Google Cloud Career Practitioners Pathway**
-* ![n8n](https://img.shields.io/badge/n8n-Workflow_Automation-EA4B71?style=flat-square&logo=n8n&logoColor=white) **n8n Workflow Automation Certification**
-* ![LinkedIn](https://img.shields.io/badge/LinkedIn_Learning-AI_for_Project_Management-0077B5?style=flat-square&logo=linkedin&logoColor=white) **AI for Project Management**
+* ![AZ - 204](https://drive.google.com/drive/u/1/folders/1tN4agpUPyHKvMizMF3jH3KR7x0GKR49N) **Microsoft Certified: Azure Developer Associat
+e**
+* ![AZ - 900](https://drive.google.com/drive/u/1/folders/1tN4agpUPyHKvMizMF3jH3KR7x0GKR49N) **Microsoft Certified: Azure Fundamentals**
+* ![Databricks](https://credentials.databricks.com/40d28b62-057b-47eb-b5a8-87a7e63f7281#acc.kbC41Zsh) **Academy Accreditation - Generative AI Fundamentals**
+* ![LinkedIn](https://drive.google.com/drive/u/1/folders/1tN4agpUPyHKvMizMF3jH3KR7x0GKR49N) **AI for Project Management**
 
 ---
 
@@ -113,7 +100,7 @@ Developed Python and Selenium automation to synchronize high-net-worth client po
 <p align="left">
 <a href="https://www.linkedin.com/in/vineesha-avasarala/" target="blank"><img align="center" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Vineesha Avasarala" /></a>
 <a href="avineesha5@gmail.com"><img align="center" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://yashdoshi.vercel.app"><img align="center" src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://vineesha035.github.io/"><img align="center" src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 </p>
 
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,100:2575fc&height=150&width=1000&section=footer)
