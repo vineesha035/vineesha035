@@ -13,7 +13,7 @@ Previously completed my **B.Tech in Computer Engineering** (Major in Data Scienc
 ---
 
 ### 🔭 Currently working as...
-* **Data Science Intern @ LLNL** · Livermore, CA · July 2026 - Present
+* **Data Science Intern @ LLNL** · Livermore, CA · July 2026 - August
 * **Data Science Intern @ MarketEq Digital** · Miami, FL · June 2026 - Present
 * **Research Assistant @ UC Riverside** · Building student-facing and internal platforms
 ---
@@ -81,8 +81,7 @@ Developed Python and Selenium automation to synchronize high-net-worth client po
 
 ### 📜 Licenses & Certifications
 
-* ![AZ - 204](https://drive.google.com/drive/u/1/folders/1tN4agpUPyHKvMizMF3jH3KR7x0GKR49N) **Microsoft Certified: Azure Developer Associat
-e**
+* ![AZ - 204](https://drive.google.com/drive/u/1/folders/1tN4agpUPyHKvMizMF3jH3KR7x0GKR49N) **Microsoft Certified: Azure Developer Associate**
 * ![AZ - 900](https://drive.google.com/drive/u/1/folders/1tN4agpUPyHKvMizMF3jH3KR7x0GKR49N) **Microsoft Certified: Azure Fundamentals**
 * ![Databricks](https://credentials.databricks.com/40d28b62-057b-47eb-b5a8-87a7e63f7281#acc.kbC41Zsh) **Academy Accreditation - Generative AI Fundamentals**
 * ![LinkedIn](https://drive.google.com/drive/u/1/folders/1tN4agpUPyHKvMizMF3jH3KR7x0GKR49N) **AI for Project Management**
