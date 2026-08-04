@@ -14,7 +14,7 @@ Previously completed my **B.Tech in Computer Engineering** (Major in Data Scienc
 
 ### 🔭 Currently working as...
 * **Data Science Intern @ LLNL** · Livermore, CA · July 2026 - August
-* **Data Science Intern @ MarketEq Digital** · Miami, FL · June 2026 - Present
+* **Data Science Intern @ MarketEq Digital** · Remote · June 2026 - Present
 * **Research Assistant @ UC Riverside** · Building student-facing and internal platforms
 ---
 
@@ -24,7 +24,7 @@ Previously completed my **B.Tech in Computer Engineering** (Major in Data Scienc
 * **Data Science Intern @ MarketEq Digital** *(June – Sept 2026 · Miami, FL)*
 
   
-* **Research Assistant @ UC Riverside** *(Aug 2025 – Present · College Station, TX)*
+* **Research Assistant @ UC Riverside** *(Aug 2025 – Present · Riverside, CA)*
 Implemented an Expert Iteration pipeline that generated, verified, filtered, and retrained LLMs on self-supervised trajectories across 154K mathematical formalization tasks. 
 
 * **Data Science Intern @ Nuvama Wealth Investment** *(Jan – May 2025 · Mumbai)*
@@ -90,8 +90,8 @@ Developed Python and Selenium automation to synchronize high-net-worth client po
 
 ### 📊 GitHub Stats
 <div align="center">
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=vineesha035 &show_icons=true&theme=radical" height="180" alt="Vineesha's GitHub Stats" />
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=vineesha035&layout=compact&theme=radical" height="180" alt="Vineesha's Top Languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=vineesha035&show_icons=true&theme=radical" height="180" alt="Vineesha's GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vineesha035&layout=compact&theme=radical" height="180" alt="Vineesha's Top Languages" />
 </div>
 ---
 
