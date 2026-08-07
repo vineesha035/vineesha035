@@ -2,7 +2,7 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=vineesha035&label=Profile%20Views&color=A960FF&style=for-the-badge)
 # Hi, I'm Vineesha! 👋
 
-I'm a Master's student in **Computational Data Science** at **University of California, Riverside** (Borns College of Engineering), focused on AI systems, data engineering, and full-stack software.
+I'm a Master's student in **Computational Data Science** at **University of California, Riverside** (Bourns College of Engineering), focused on AI systems, data engineering, and full-stack software.
 
 Previously completed my **B.Tech in Computer Engineering** (Major in Data Science) at **Ramrao Adik Institute of Technology**, graduating with a **3.89 GPA**.
 
