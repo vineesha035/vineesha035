@@ -12,12 +12,6 @@ Previously completed my **B.Tech in Computer Engineering** (Major in Data Scienc
 
 ---
 
-### 🔭 Currently working as...
-* **Data Science Intern @ LLNL** · Livermore, CA · July 2026 - August
-* **Data Science Intern @ MarketEq Digital** · Remote · June 2026 - Present
-* **Research Assistant @ UC Riverside** · Building student-facing and internal platforms
----
-
 ### 💼 Professional Experience
 
 * **Data Science Intern @ LLNL** *(July – Aug 2026 · Livermore, CA)*
